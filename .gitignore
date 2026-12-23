@@ -1,0 +1,18 @@
+# Build output
+/target/
+
+# Runtime state
+*.sqlite
+*.sqlite-*
+/runs/
+
+# Never commit: secrets, models, evidence
+.env
+.env.*
+*.gguf
+*.safetensors
+*.evtx
+*.pcap
+*.pcapng
+
+.DS_Store
